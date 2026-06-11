@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NORSAL - مطعم البحر</title>
+    <!-- TailwindCSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- تخصيص الألوان -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'norsal-blue': '#1E3A8A',
+              'norsal-gold': '#D4AF37',
+              'norsal-sand': '#F5E6D3',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap');
+      * {
+        font-family: 'Tajawal', sans-serif;
+      }
+      .food-card {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+      .food-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
